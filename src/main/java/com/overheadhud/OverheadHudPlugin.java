@@ -360,7 +360,7 @@ public class OverheadHudPlugin extends Plugin
 		{
 			return null;
 		}
-		specCost = SpecCosts.forWeapon(itemManager.getItemComposition(item.getId()).getName());
+		specCost = SpecCosts.forWeapon(item.getId(), itemManager.getItemComposition(item.getId()).getName());
 		return equipment(item);
 	}
 

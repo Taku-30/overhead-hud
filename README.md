@@ -2,7 +2,7 @@
 
 By Taku-30.
 
-![Overhead HUD above a character: HP, prayer, special attack and stamina bars, attack timer and attack style](screenshot.png)
+![Overhead HUD in a fight: HP, prayer, special attack and stamina bars, attack timer and attack style above the player, and an HP bar with name and level above the enemy](screenshot.png)
 
 Everything you need in a fight, right above your character: HP, prayer, special attack and stamina, an attack timer, your attack style and active prayers. Your target gets its own HP bar with name and level.
 

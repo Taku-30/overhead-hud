@@ -71,6 +71,10 @@ public class LogicTest
 		assertEquals(50, SpecCosts.forWeapon("Magic shortbow (i)"));
 		assertEquals(55, SpecCosts.forWeapon("Magic shortbow"));
 		assertEquals(0, SpecCosts.forWeapon("Rune scimitar"));
+		assertEquals(35, SpecCosts.forWeapon("Burning claws"));
+		assertEquals(75, SpecCosts.forWeapon("Keris partisan of the sun"));
+		assertEquals(60, SpecCosts.forWeapon(4153, "Granite maul"));
+		assertEquals(50, SpecCosts.forWeapon(24225, "Granite maul"));
 	}
 
 	@Test
