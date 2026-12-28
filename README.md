@@ -2,7 +2,7 @@
 
 By Taku-30.
 
-Tester's guide: [English](GUIDE.md) | [Suomeksi](OHJE.md)
+![Overhead HUD above a character: HP, prayer, special attack and stamina bars, attack timer and attack style](screenshot.png)
 
 Everything you need in a fight, right above your character: HP, prayer, special attack and stamina, an attack timer, your attack style and active prayers. Your target gets its own HP bar with name and level.
 
@@ -15,20 +15,6 @@ Everything you need in a fight, right above your character: HP, prayer, special 
 - **Your look:** sizes, colors, borders, rounding and text, and when each part is shown.
 
 The plugin only shows information. It does not click, type or send anything to the game.
-
-## Suomeksi
-
-Kaikki taistelussa tarvittava suoraan hahmosi yläpuolella: HP, prayer, special attack ja stamina, hyökkäysajastin, hyökkäystyyli ja päällä olevat prayerit. Vihollinen saa oman HP-palkin, jossa on nimi ja taso.
-
-- **Neljä palkkia haluamassasi järjestyksessä:** HP, prayer, special attack ja stamina. Voit jättää turhat pois.
-- **Hyökkäysajastin:** laskee tickit seuraavaan iskuusi ja huomioi syömisen viiveen.
-- **Hyökkäystyyli:** näyttää ikonina tai tekstinä, onko käytössä stab, slash, crush, magic vai light, standard tai heavy ranged.
-- **Prayer:** pisteet, jäljellä oleva aika ja flick-viiva sekä päällä olevien prayerien kuvakkeet.
-- **Ruoan ja juomien esikatselu:** näet, paljonko palautuisi ja meneekö osa hukkaan.
-- **Vihollisen palkki:** arvioitu HP, nimi ja taso, jonka väri kertoo eron omaan tasoosi.
-- **Oma ulkoasu:** koot, värit, reunat, pyöristys ja teksti sekä se, milloin mikäkin osa näkyy.
-
-Plugin vain näyttää tietoa. Se ei klikkaa, kirjoita eikä lähetä mitään peliin.
 
 ## Credits
 
